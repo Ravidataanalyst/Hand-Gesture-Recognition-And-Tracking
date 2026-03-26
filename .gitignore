@@ -1,0 +1,42 @@
+
+---
+
+# ✅ `.gitignore`
+
+This is important because your dataset + model files are heavy.
+
+```gitignore
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environment
+venv/
+env/
+
+# Flask
+instance/
+.webassets-cache
+
+# Model files (optional - keep if large)
+*.h5
+
+# Dataset folders (VERY IMPORTANT)
+hagrid-sample-120k-384p/
+MNIST/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
